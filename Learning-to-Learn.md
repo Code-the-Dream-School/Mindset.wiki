@@ -90,7 +90,7 @@ Now, why is this so important for new developers? Picture this: you're faced wit
 
 See the difference? A growth mindset is like having a trusty sidekick cheering you on through the ups and downs of your coding journey. It helps you embrace challenges, learn from mistakes, and ultimately, become a coding superhero.
 
-Watch this 5-min video to learn more: https://www.youtube.com/watch?v=KUWn_TJTrnU 
+Watch this 5-min video below to see examples of a growth vs. fixed mindset. Which one are you? https://www.youtube.com/watch?v=KUWn_TJTrnU 
 
 But how do you develop this awesome mindset? It's simpler than you think! Start by changing the way you talk to yourself. Instead of saying, "I can't do this," try saying, "I can't do this yet, but I'm going to give it my best shot!" Celebrate your progress, no matter how small, and remember that every mistake is just a stepping stone to success!
 
@@ -113,7 +113,7 @@ It’s very easy to fall into the trap of comparing yourself to other developers
 
 People tend to not share the hard and frustrating parts of coding that they 100% also experience. You rarely see tweets talking about the 4 hours someone spent debugging a JavaScript issue or the long nights of struggling to implement a small new feature in a mobile app. These experiences simply don’t get shared as often because you only see the “tip of the iceberg.” 
 
-Watch the video to understand the iceberg analogy:
+Watch this 5-min video to understand the iceberg analogy:
 https://www.youtube.com/watch?v=11mVD2rPtIM 
 
 It’s also worth noting that coding isn’t a competition. You’re not trying to “beat” the other developers, online or in your job. Everybody is on their own journey. You don’t know how far someone else is along theirs.
