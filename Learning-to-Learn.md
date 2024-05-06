@@ -54,10 +54,7 @@ Developing positive study habits is all about finding what works best for you an
 ### Get Organized
 Better organization can help you prioritize tasks, maintain concentration, and optimize your study time. Here are some of our favorite techniques:
 * **The Pomodoro Technique**: This method has been shown to increase your focus and productivity and involves the following steps:
-1. Set a timer for 25 minutes where you do uninterrupted work.
-2. When the timer goes off, take a break for 5 minutes. This is when you can run to the bathroom or check your phone.
-3. After the break, you work for another 25 minutes. Repeat this process a few times.
-4. After a few cycles, you can take a longer break of 30 minutes – enough for taking a walk or lunch, etc.
+![](https://images.prismic.io/sketchplanations/62e61034-b66a-4ede-a5db-a5cbc39d55e7_SP+587+-+The+Pomodoro+technique.jpg?auto=compress%2Cformat&fit=max&w=3840&q=50)
 * **Break Down Tasks**: Breaking down tasks means taking big assignments and splitting them into smaller, easier parts. Focus on one step at a time to make tasks feel less overwhelming and so that you can see your progress more clearly. 
 * **Create a Productive Study Space**: Turn off notifications on your phone, seek out a quiet spot, and consider using tools to block distracting websites. By limiting distractions, you can remember more of what you're learning and get more done during your study time!
 
