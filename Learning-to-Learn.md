@@ -9,14 +9,16 @@ We will be going through the following sections:
 ## Student Handbook
 This student handbook is designed to be a resource for you. Think of it as your map in a new land. Understanding its contents will help guide you through your CTD experience and set you up for success!
 
-**[Student Handbook](https://docs.google.com/document/d/1LH3BlM7vdVSb9m0eNJElx3xbhmtwLXhCHD5tkq-acVU/edit?usp=sharing )**
+**[Review the Student Handbook here.](https://docs.google.com/document/d/1LH3BlM7vdVSb9m0eNJElx3xbhmtwLXhCHD5tkq-acVU/edit?usp=sharing )**
 
 You may review all of it if you wish, or only refer to it when necessary, but we highly recommend you read through the following sections to learn what is expected of you: 
 * [Program Path](https://docs.google.com/document/d/1LH3BlM7vdVSb9m0eNJElx3xbhmtwLXhCHD5tkq-acVU/edit#heading=h.ybgdd0y7ijw), 
 * [Code of Conduct](https://docs.google.com/document/d/1LH3BlM7vdVSb9m0eNJElx3xbhmtwLXhCHD5tkq-acVU/edit#heading=h.kb24co563e4y), and most importantly, 
 * all of the [Academic Policies](https://docs.google.com/document/d/1LH3BlM7vdVSb9m0eNJElx3xbhmtwLXhCHD5tkq-acVU/edit#heading=h.qnfhbiiq74wb).
 
-After you finish reviewing, please take our brief **Student Handbook Quiz**: https://forms.gle/DxsJMWmhYeRfEUzC9
+After you finish reviewing, please take our 2-min student handbook quiz.
+
+**[Take the Student Handbook Quiz here.](https://forms.gle/DxsJMWmhYeRfEUzC9)** 
 
 This quiz is **self-grading**, meaning you'll receive instant feedback on your answers. After clicking the "Submit" button on the quiz, make sure you click "**View Score**" afterwards and review the correct answers carefully to any questions you may have missed.
 
@@ -53,8 +55,8 @@ Developing positive study habits is all about finding what works best for you an
 Better organization can help you prioritize tasks, maintain concentration, and optimize your study time. Here are some of our favorite techniques:
 * **The Pomodoro Technique**: This method has been shown to increase your focus and productivity and involves the following steps:
 1. Set a timer for 25 minutes where you do uninterrupted work.
-2. When the timer goes off, take a break for 5 minutes. This is when you can run to the bathroom or check your phone. 
-3. After the break, you work for another 25 minutes. Repeat this process a few times. 
+2. When the timer goes off, take a break for 5 minutes. This is when you can run to the bathroom or check your phone.
+3. After the break, you work for another 25 minutes. Repeat this process a few times.
 4. After a few cycles, you can take a longer break of 30 minutes – enough for taking a walk or lunch, etc.
 * **Break Down Tasks**: Breaking down tasks means taking big assignments and splitting them into smaller, easier parts. Focus on one step at a time to make tasks feel less overwhelming and so that you can see your progress more clearly. 
 * **Create a Productive Study Space**: Turn off notifications on your phone, seek out a quiet spot, and consider using tools to block distracting websites. By limiting distractions, you can remember more of what you're learning and get more done during your study time!
