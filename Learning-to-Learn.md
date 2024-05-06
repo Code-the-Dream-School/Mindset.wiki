@@ -109,12 +109,9 @@ You need to stop seeing programming as something you either know, or don’t kno
 
 It’s very easy to fall into the trap of comparing yourself to other developers. Especially on social media platforms like Twitter or Linkedin, with tons of amazing developers that all seem smarter than you. They make more money, they have more followers, and they're probably better coders. This might hurt your confidence, or make you feel inadequate and incapable of even attempting to become a developer.
 
-![](https://elementaryspeaking.com/wp-content/uploads/2016/10/mindset-photo.jpg)
-
 People tend to not share the hard and frustrating parts of coding that they 100% also experience. You rarely see tweets talking about the 4 hours someone spent debugging a JavaScript issue or the long nights of struggling to implement a small new feature in a mobile app. These experiences simply don’t get shared as often because you only see the “tip of the iceberg.” 
 
-Watch this 5-min video to understand the iceberg analogy:
-https://www.youtube.com/watch?v=11mVD2rPtIM 
+![](https://elementaryspeaking.com/wp-content/uploads/2016/10/mindset-photo.jpg)
 
 It’s also worth noting that coding isn’t a competition. You’re not trying to “beat” the other developers, online or in your job. Everybody is on their own journey. You don’t know how far someone else is along theirs.
 
