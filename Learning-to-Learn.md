@@ -87,7 +87,7 @@ A growth mindset believes in the power of learning and improvement. Instead of s
 
 Now, why is this so important for new developers? Picture this: you're faced with a tricky coding problem that seems impossible to crack. With a fixed mindset, you might throw in the towel and think, "I'll never get this." But with a growth mindset, you'd roll up your sleeves and say, "This might be tough, but I can figure it out with some effort and perseverance!"
 
-https://bpb-us-e1.wpmucdn.com/sites.dartmouth.edu/dist/8/197/files/2017/05/Growth-Mindset_Copyright-Big-Change1.jpg
+![](https://bpb-us-e1.wpmucdn.com/sites.dartmouth.edu/dist/8/197/files/2017/05/Growth-Mindset_Copyright-Big-Change1.jpg)
 
 See the difference? A growth mindset is like having a trusty sidekick cheering you on through the ups and downs of your coding journey. It helps you embrace challenges, learn from mistakes, and ultimately, become a coding superhero.
 
@@ -109,6 +109,8 @@ You need to stop seeing programming as something you either know, or don’t kno
 ### Understand the Iceberg Analogy
 
 It’s very easy to fall into the trap of comparing yourself to other developers. Especially on social media platforms like Twitter or Linkedin, with tons of amazing developers that all seem smarter than you. They make more money, they have more followers, and they're probably better coders. This might hurt your confidence, or make you feel inadequate and incapable of even attempting to become a developer.
+
+![](https://elementaryspeaking.com/wp-content/uploads/2016/10/mindset-photo.jpg)
 
 People tend to not share the hard and frustrating parts of coding that they 100% also experience. You rarely see tweets talking about the 4 hours someone spent debugging a JavaScript issue or the long nights of struggling to implement a small new feature in a mobile app. These experiences simply don’t get shared as often because you only see the “tip of the iceberg.” 
 
