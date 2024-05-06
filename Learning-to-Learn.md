@@ -70,10 +70,11 @@ As you decide which of these you want to start using, make sure you take note of
 Research has shown that writing down your goals is **70% more likely** to generate success. By prioritizing tasks in a written format, your attention is directed to where it’s needed most. Putting your goals on paper clarifies your intentions, monitors your progress, and boosts memory retention. It's the ultimate key to transforming aspirations into achievements!
 
 Now it's your turn to create your own study plan:
-1. Click on the link provided below and answer the questions it asks. 
+1. Click on the Study Plan link provided below and answer the questions on the form. 
 2. Follow the instructions on the page, and you'll eventually be guided to make a Google spreadsheet that outlines your study plan. 
-3. Once you've filled out the spreadsheet, upload it to the form and submit the form. 
-4. Click here to access the **Study Plan Form**: https://airtable.com/appoSRJMlXH9KvE6w/shrlKFdru9yriJj0f 
+3. Once you've filled out the spreadsheet, upload it to the form, make sure you've answered all the questions, and click submit. 
+
+**[Access the Study Plan Form here](https://airtable.com/appoSRJMlXH9KvE6w/shrlKFdru9yriJj0f ).**
 
 This activity is **mandatory**, and CTD staff will review your study plan to make sure it's practical and achievable. This is your chance to take charge of your learning and set yourself up for success!
 
