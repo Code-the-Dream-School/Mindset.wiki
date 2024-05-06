@@ -96,12 +96,14 @@ But how do you develop this awesome mindset? It's simpler than you think! Start 
 
 It’s also important to be okay with making mistakes. Making mistakes is actually a good thing! By figuring out why your mistakes happened, you’re learning the ins and outs of what you’re trying to internalize. And when you’re learning, you won’t need the code for anything else, so it doesn’t matter that it’s bad or has issues. **Mistakes are how you learn and improve.**
 
-### Imposter Syndrome
-Imposter syndrome is a psychological pattern in which one doubts one's accomplishments and has a persistent internalized fear of being exposed as a fraud.
+### Imposter Phenomenon
+The imposter phenomenon is a psychological pattern in which one doubts one's accomplishments and has a persistent internalized fear of being exposed as a fraud.
 
 Imposter syndrome is a huge problem among developers. It is this nagging feeling of not being good enough. That you will never be good enough. And that sooner or later, someone will figure out that you don’t know how to code at all - and that you’ve been a fraud the entire time.
 
 If you've ever felt this way as a developer, believe me, you are not alone. It's very common in the industry to perceive yourself as inadequate. Coding can be difficult and will make you feel stupid when you take a while to solve a problem or fix a bug. This is the root cause of imposter syndrome in developers: “If I'm so bad at coding, why would anybody pay me to do it? It's just a question of time before they find out that I suck”. Almost every developer has felt this at one point or another.
+
+Watch this 13-min to hear advice from a software engineer dealing with imposter phenomenon: https://www.youtube.com/watch?v=DYPdsCN69lc 
 
 You need to stop seeing programming as something you either know, or don’t know, and instead view it as a continuous journey. You will never be “finished” learning, and you will never be a “perfect” developer. Realizing this is one of the key steps to dealing with imposter syndrome. Every failure along the way, every bug you spend hours fixing or “easy” features that end up taking weeks, is an opportunity to grow. Learning is a journey, not a destination.
 
