@@ -1,6 +1,3 @@
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkCTiRmUd_X4R1JRZd0B_1CdqWQ0VcJRNeHlqbf3FT&s)
-
-# Learning to Learn
 Learning how to learn is the art of being able to quickly pick up new skills as they come along. This will be useful throughout your entire coding career, and it’s the absolute fastest way to increase your productivity.
 
 We will be going through the following sections:
@@ -21,7 +18,7 @@ You may review all of it if you wish, or only refer to it when necessary, but we
 
 After you finish reviewing, please take our brief **Student Handbook Quiz**: https://forms.gle/DxsJMWmhYeRfEUzC9
 
-This quiz is s**elf-grading**, meaning you'll receive instant feedback on your answers. After clicking the "Submit" button on the quiz, make sure you click "**View Score**" afterwards and review the correct answers carefully to any questions you may have missed.
+This quiz is **self-grading**, meaning you'll receive instant feedback on your answers. After clicking the "Submit" button on the quiz, make sure you click "**View Score**" afterwards and review the correct answers carefully to any questions you may have missed.
 
 While the grade itself is not recorded and will not impact your participation at Code the Dream, **at least one attempted completion of this quiz is mandatory.** 
 
@@ -33,7 +30,7 @@ Firstly, you need to figure out how you learn best. Here are some options below:
 * **Learn by Books**: Some people learn best from reading books, which tend to be very in-depth but can also become outdated quickly. 
 * **Learn by Video**: Others learn best from video, appreciating the visual elements and being able to follow along. 
 * **Learn by Examples**: Some learn by reading documentation and source code. 
-* **Learn by Doing**: Others learn best by just jumping into the code and failing along the way.
+* **Learn by Doing**: Others learn best by just jumping into the code, learning form their mistakes, and improving along the way.
 * **Learn by Teaching**: Especially if you’re not an expert, when you mentor others, you’re in the unique position of being able to understand the problems that others are facing. This makes you super qualified to teach what you’ve just learned even if you do not feel qualified to do so.
 
 There is no right or wrong way. It’s all individual. What matters is that you find the style that works for you. Most often, it is a combination of multiple options, and sometimes even all of the above.
@@ -42,14 +39,14 @@ Other than recognizing how you learn best, there are multiple other strategies, 
 
 ### Getting Started
 Sometimes, just sitting down and starting to study is the hardest part! Here are some strategies to help with that:
-* **Just 10 Minutes**: Make a commitment to yourself: "_I will code for a minimum of 10 minutes daily._" By setting such a short timeframe, you're tricking your brain into initiating action, which is often the biggest hurdle! Once you've started, you'll find yourself naturally inclined to code for much longer if you wish. (Another variation of this is “_I will just sit down and get 1 thing done._”)
+* **Just 30 Minutes**: Make a commitment to yourself: "_I will code for a minimum of 30 minutes daily._" By setting such a short timeframe, you're tricking your brain into initiating action, which is often the biggest hurdle! Once you've started, you'll find yourself naturally inclined to code for much longer if you wish. (Another variation of this is “_I will just sit down and get 1 thing done._”)
 * **Make a Plan vs. Just Beginning**: Making a plan breaks down the assignment, sets goals, and establishes a completion timeline, providing structure and clarity. On the other hand, just beginning the assignment involves diving in without extensive planning, offering immediate action and momentum. To determine the best strategy for you, consider your preferences and comfort with uncertainty, and experiment to find the right balance.
 * **Use a Calendar / Planner:** By incorporating your deadlines, mentor sessions, and study sessions into a structured schedule, you create a visual roadmap to success that allows you to plan ahead and establish regular times for studying. You can also utilize reminders and alarms to prompt you for upcoming tasks or deadlines. 
 * **Start with the Hardest vs. Easiest**: Starting with the easiest task provides immediate gratification and boosts confidence but may lead to neglecting important tasks. Conversely, tackling the hardest task first while energized allows for efficient use of peak energy levels but risks feeling overwhelmed. Which one works best for you?
 
 ### Developing Positive Study Habits
 Developing positive study habits is all about finding what works best for you and sticking to it. Here are a few ideas shared by past students who have successfully completed CTD:  
-* **Self-Explanation**: This technique involves explaining to yourself what you know about a topic when you’re learning something new. It entails summarizing information out loud, identifying confusing areas, and linking new knowledge with existing knowledge to enhance understanding. Watch this [15-minute video](https://www.youtube.com/watch?v=IqqP1YjRWmw&t=5s) for a coding example and more insights (ignore the pre-test/post-test mentioned in the video).
+* **Self-Explanation**: This technique involves explaining to yourself what you know about a topic when you’re learning something new. It entails summarizing information out loud, identifying confusing areas, and linking new knowledge with existing knowledge to enhance understanding. Watch this 15-minute video for a coding example and more insights (ignore the pre-test/post-test mentioned in the video): https://www.youtube.com/watch?v=IqqP1YjRWmw&t=5s
 * **Earlier Deadlines**: Set a “soft” deadline to finish your work before it's actually due. For example, if the assignment is due Tuesday, try to get it done by Sunday. By doing this, you give yourself extra time in case things don't go as planned or if you need to make changes. It helps to lower stress at the last minute and avoid procrastination!
 * **Reward Yourself**: When you link studying with positive rewards, it can make you want to study more, keep going even when it's tough, and feel good about learning. You can do this by rewarding yourself with a favorite snack or exciting activity once you finish an assignment or reach a goal.
 ### Get Organized
