@@ -15,7 +15,7 @@ Answer the questions below and submit your answers on the [Study Plan Submission
 * Is Code the Dream a priority for you? Explain why or why not.
 * Think about a time when you were most productive. What specific strategies, habits, or behaviors did you use during that period? How can you adapt or incorporate those strategies for the next 18 weeks at Code the Dream? 
 * In addition to the ideas you just came up with, review the Recommended Learning Strategies in your "Learning to Learn" lesson material – which ones do you want to try out?
-* It's time to make your own study plan! After following the instructions, save and upload your study plan spreadsheet by clicking "Attach file." 
+* It's time to make your own study plan! After following the instructions, save your study plan spreadsheet as a PDF and upload it by clicking "Attach file." 
 * Take a final look at your study plan. What challenges are you going to run into when you try to study during this time and how will you handle those challenges?
 
 ### **[Take the Student Handbook Quiz here.](https://forms.gle/DxsJMWmhYeRfEUzC9)**
