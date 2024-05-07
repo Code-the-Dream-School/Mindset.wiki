@@ -130,6 +130,7 @@ With that said, it is absolutely crucial that you learn from other developers. L
 
 ### Sleep
 One of the most important aspects of learning is getting enough sleep. When you sleep, processes are happening in your brain that moves information you’ve just learned from your short-term memory, onto the “hard drive” that is your long-term memory. By sleeping, this process also frees up your short-term memory to learn even more the following day. It’s why students who cram everything before an exam tend to forget it all a week later. They don’t allow the process of sleep to do its magic!
+
 ### Ask for Help
 Voicing your fears to fellow students or mentors is a way to share that you need help on a task. You can avoid hours spent stuck on a task if you’re open about when you need a little help.
 
