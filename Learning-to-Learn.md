@@ -72,7 +72,7 @@ Research has shown that writing down your goals is **70% more likely** to genera
 Now it's your turn to create your own study plan:
 1. Click on the Study Plan link provided below and answer the questions on the form. 
 2. Follow the instructions on the page, and you'll eventually be guided to make a Google spreadsheet that outlines your study plan. 
-3. Once you've filled out the spreadsheet, upload it to the form, make sure you've answered all the questions, and click submit. 
+3. Once you've filled out the spreadsheet, save it as a PDF, upload it to the form, make sure you've answered all the other questions on the form, and click submit. 
 
 **[Access the Study Plan Submission Form here](https://airtable.com/appoSRJMlXH9KvE6w/shrlKFdru9yriJj0f ).**
 
