@@ -19,4 +19,4 @@ Answer the questions below and submit your answers on the Study Plan Submission 
 * Take a final look at your study plan. What challenges are you going to run into when you try to study during this time and how will you handle those challenges?
 
 ### **[Take the Student Handbook Quiz here.](https://forms.gle/DxsJMWmhYeRfEUzC9)**
-### **[Submit the Study Plan Form here.](https://airtable.com/appoSRJMlXH9KvE6w/shrlKFdru9yriJj0f)**
+### **[Submit the Study Plan Submission Form here.](https://airtable.com/appoSRJMlXH9KvE6w/shrlKFdru9yriJj0f)**
