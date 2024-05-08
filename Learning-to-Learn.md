@@ -25,7 +25,7 @@ This quiz is **self-grading**, meaning you'll receive instant feedback on your a
 While the grade itself is not recorded and will not impact your participation at Code the Dream, **at least one attempted completion of this quiz is mandatory.** 
 
 ## Recommended Learning Strategies
-When you’re learning, you should write as much code as possible. You need as much practice as you can get, and as many hours as possible to allow your brain to obtain the information. In order to do this, you’ll need some strong learning strategies to help you concentrate and focus as you begin absorbing new information.
+For many of you, this might be your first time learning to code, and you might need to utilize a completely different set of learning strategies than what you have used in the past to learn other skills. Coding requires intense focus and it's important to practice every single day. You will probably also have to get used to failing more often than you are comfortable with, but that's normal and it's all part of the journey. Therefore, figuring out which learning strategies work best for you early on is important. Below, we outline some strategies to consider:
 
 ### How Do You Learn Best?
 Firstly, you need to figure out how you learn best. Here are some options below:
@@ -35,7 +35,7 @@ Firstly, you need to figure out how you learn best. Here are some options below:
 * **Learn by Doing**: Others learn best by just jumping into the code, learning form their mistakes, and improving along the way.
 * **Learn by Teaching**: Especially if you’re not an expert, when you mentor others, you’re in the unique position of being able to understand the problems that others are facing. This makes you super qualified to teach what you’ve just learned even if you do not feel qualified to do so.
 
-There is no right or wrong way. It’s all individual. What matters is that you find the style that works for you. Most often, it is a combination of multiple options, and sometimes even all of the above.
+There is no right or wrong way. It’s all individual. What matters is that you find the style that works for you. Most often, it is a combination of multiple options, and sometimes even all of the above. Code the Dream provides materials in a variety of formats to help you absorb the information no matter which style you prefer.
 
 Other than recognizing how you learn best, there are multiple other strategies, habits, and behaviors you can implement to improve your focus and make your learning as efficient as possible. Here are some strategies below to help you get started on brainstorming what works best for you.
 
