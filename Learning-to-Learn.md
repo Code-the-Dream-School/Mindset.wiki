@@ -97,13 +97,17 @@ It’s also important to be okay with making mistakes. Making mistakes is actual
 ### Imposter Phenomenon
 The imposter phenomenon is a psychological pattern in which one doubts one's accomplishments and has a persistent internalized fear of being exposed as a fraud.
 
-Imposter phenomenon is a huge problem among developers. It is this nagging feeling of not being good enough. That you will never be good enough. And that sooner or later, someone will figure out that you don’t know how to code at all - and that you’ve been a fraud the entire time.
+58% of tech employees experience imposter phenomenon. Read how to overcome it in [this article](https://medium.com/wearefutureworks/58-of-tech-employees-experience-imposter-syndrome-heres-how-to-overcome-it-78172d8a2258).
 
-If you've ever felt this way as a developer, believe me, you are not alone. It's very common in the industry to perceive yourself as inadequate. Coding can be difficult and will make you feel stupid when you take a while to solve a problem or fix a bug. This is the root cause of imposter syndrome in developers: “If I'm so bad at coding, why would anybody pay me to do it? It's just a question of time before they find out that I suck”. Almost every developer has felt this at one point or another.
+Imposter phenomenon is a huge problem among developers. It is this nagging feeling of not being good enough. That you will never be good enough. And that sooner or later, someone will figure out that you don’t know how to code at all - and that you’ve been a fraud the entire time.
 
 Watch this 13-min to hear advice from a software engineer dealing with imposter phenomenon: https://www.youtube.com/watch?v=DYPdsCN69lc 
 
-**Learning is a journey, not a destination.**Programming isn't something you either know or don't know; rather, it is a continuous process. You will never be “finished” learning, and you will never be a “perfect” developer. Realizing this is one of the key steps to dealing with imposter syndrome. Every failure along the way, every bug you spend hours fixing or “easy” features that end up taking weeks, is an opportunity to grow. 
+**Learning is a journey, not a destination.**Programming isn't something you either know or don't know; rather, it is a continuous process. You will never be “finished” learning, and you will never be a “perfect” developer. Realizing this is one of the key steps to dealing with imposter syndrome. Every failure along the way, every bug you spend hours fixing or “easy” features that end up taking weeks, is an opportunity to grow.
+
+8 women in tech share advice on overcoming imposter phenomenon in this article [here](https://www.builtinnyc.com/articles/women-tech-overcoming-imposter-syndrome). These women share how they are embracing growth and mistakes during their tech journey.
+
+We strongly encourage you to read these articles and watch the video on imposter syndrome. Starting your coding journey often comes with feeling like an imposter due to the overwhelming amount of new info and the underrepresentation of certain groups like women, people of color, and those without traditional education backgrounds. Remember, to be kind to yourself and embrace the learning process!
 
 ### Understand the Iceberg Analogy
 
