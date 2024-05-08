@@ -138,4 +138,4 @@ Voicing your fears to fellow students or mentors is a way to share that you need
 
 Asking for help earlier on will help you unblock yourself. You will feel better about your work and how much you can get done on a given day. That’s not to say you should always ask for help. When tackling a challenging problem, you need to first try to solve it yourself. Setting a timer for yourself so as to not sink too much time into one problem is a good practice.
 
-When you cannot make progress, approach a colleague with your idea for a solution and one to two things that you’ve tried already. Read through the “Asking for Help” page in the General Information section here:
+When you cannot make progress, approach a colleague with your idea for a solution and one to two things that you’ve tried already. For more information, read through the “Asking for Help” page in the General Information section.
