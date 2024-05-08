@@ -95,19 +95,17 @@ But how do you develop this awesome mindset? It's simpler than you think! Start 
 It’s also important to be okay with making mistakes. Making mistakes is actually a good thing! By figuring out why your mistakes happened, you’re learning the ins and outs of what you’re trying to internalize. And when you’re learning, you won’t need the code for anything else, so it doesn’t matter that it’s bad or has issues. **Mistakes are how you learn and improve.**
 
 ### Imposter Phenomenon
-The imposter phenomenon is a psychological pattern in which one doubts one's accomplishments and has a persistent internalized fear of being exposed as a fraud.
+Imposter phenomenon is a nagging feeling of not being good enough, that you will never be good enough, and that sooner or later, someone will figure out that you don’t know how to code at all - and that you’ve been a fraud the entire time! Doubting one's accomplishments and having a persistent internalized fear of being exposed as a fraud is incredibly common within the tech industry. In fact, 58% of tech employees experience imposter phenomenon. Read more about where it comes from and what its effects are here in [this article](https://medium.com/wearefutureworks/58-of-tech-employees-experience-imposter-syndrome-heres-how-to-overcome-it-78172d8a2258).
 
-58% of tech employees experience imposter phenomenon. Read how to overcome it in [this article](https://medium.com/wearefutureworks/58-of-tech-employees-experience-imposter-syndrome-heres-how-to-overcome-it-78172d8a2258).
+Starting your coding journey often comes with feeling like an imposter due to the overwhelming amount of new information and the underrepresentation of certain groups such as women, people of color, and those without traditional education backgrounds. Despite how the terms "imposter phenomenon" or "imposter syndrome" can make this sound like a personal issue, it is very much a systemic problem imposed upon underrepresented groups due to a lack of diversity within the tech industry. This is one of the main issues that organizations like Code the Dream are working to change!
 
-Imposter phenomenon is a huge problem among developers. It is this nagging feeling of not being good enough. That you will never be good enough. And that sooner or later, someone will figure out that you don’t know how to code at all - and that you’ve been a fraud the entire time.
+Read this article about 8 women in tech who share advice on overcoming imposter phenomenon [here](https://www.builtinnyc.com/articles/women-tech-overcoming-imposter-syndrome). These women share how they are embracing growth and mistakes during their tech journey.
 
-Watch this 13-min to hear advice from a software engineer dealing with imposter phenomenon: https://www.youtube.com/watch?v=DYPdsCN69lc 
+Learning is a journey, not a destination. Programming isn't something you either know or don't know; rather, it is a continuous process. You will never be “finished” learning, and you will never be a “perfect” developer. Realizing this is one of the key steps to dealing with imposter syndrome. Every failure along the way, every bug you spend hours fixing or “easy” features that end up taking weeks, is an opportunity to grow.
 
-**Learning is a journey, not a destination.** Programming isn't something you either know or don't know; rather, it is a continuous process. You will never be “finished” learning, and you will never be a “perfect” developer. Realizing this is one of the key steps to dealing with imposter syndrome. Every failure along the way, every bug you spend hours fixing or “easy” features that end up taking weeks, is an opportunity to grow.
+To hear directly from a software developer on how to deal with imposter syndrome, watch this 13-min video here: https://www.youtube.com/watch?v=DYPdsCN69lc 
 
-8 women in tech share advice on overcoming imposter phenomenon in this article [here](https://www.builtinnyc.com/articles/women-tech-overcoming-imposter-syndrome). These women share how they are embracing growth and mistakes during their tech journey.
-
-We strongly encourage you to read these articles and watch the video on imposter syndrome. Starting your coding journey often comes with feeling like an imposter due to the overwhelming amount of new info and the underrepresentation of certain groups like women, people of color, and those without traditional education backgrounds. Remember, to be kind to yourself and embrace the learning process!
+We strongly encourage you to read these articles and watch the video on imposter syndrome. Remember, to be kind to yourself and embrace the learning process!
 
 ### Understand the Iceberg Analogy
 
