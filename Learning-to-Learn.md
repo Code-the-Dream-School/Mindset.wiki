@@ -33,7 +33,7 @@ Firstly, you need to figure out how you learn best. Here are some options below:
 * **Learn by Video**: Others learn best from video, appreciating the visual elements and being able to follow along. 
 * **Learn by Examples**: Some learn by reading documentation and source code. 
 * **Learn by Doing**: Others learn best by just jumping into the code, learning form their mistakes, and improving along the way.
-* **Learn by Teaching**: Especially if you’re not an expert, when you mentor others, you’re in the unique position of being able to understand the problems that others are facing. This makes you super qualified to teach what you’ve just learned even if you do not feel qualified to do so.
+* **Learn by Teaching**: The term "[rubber ducking](https://medium.com/@katiebrouwers/why-rubber-ducking-is-one-of-your-greatest-resources-as-a-developer-99ac0ee5b70a)" refers to when a programmer explains their code problem to a rubber duck or another person. It sounds silly, but it helps you solve the issue. By talking it out, you often figure out what's wrong. It's like teaching the other person (or the duck), but really you're teaching yourself. It helps because explaining the problem out loud forces you to think it through step by step, often revealing the solution.
 
 There is no right or wrong way. It’s all individual. What matters is that you find the style that works for you. Most often, it is a combination of multiple options, and sometimes even all of the above. Code the Dream provides materials in a variety of formats to help you absorb the information no matter which style you prefer.
 
@@ -80,7 +80,7 @@ This activity is **mandatory**, and CTD staff will review your study plan to mak
 
 ## Improving Your Mindset
 ### Growth Mindset
-A growth mindset believes in the power of learning and improvement. Instead of seeing obstacles as barriers, people with a growth mindset view them as chances to grow and develop their skills.
+Someone with a growth mindset strongly believes in the power of learning and improvement. Instead of seeing obstacles as barriers, people with a growth mindset view them as chances to grow and develop their skills.
 
 Now, why is this so important for new developers? Picture this: you're faced with a tricky coding problem that seems impossible to crack. With a fixed mindset, you might throw in the towel and think, "I'll never get this." But with a growth mindset, you'd roll up your sleeves and say, "This might be tough, but I can figure it out with some effort and perseverance!"
 
@@ -103,7 +103,7 @@ If you've ever felt this way as a developer, believe me, you are not alone. It's
 
 Watch this 13-min to hear advice from a software engineer dealing with imposter phenomenon: https://www.youtube.com/watch?v=DYPdsCN69lc 
 
-**Learning is a journey, not a destination.** You need to stop seeing programming as something you either know, or don’t know, and instead view it as a continuous process. You will never be “finished” learning, and you will never be a “perfect” developer. Realizing this is one of the key steps to dealing with imposter syndrome. Every failure along the way, every bug you spend hours fixing or “easy” features that end up taking weeks, is an opportunity to grow. 
+**Learning is a journey, not a destination.**Programming isn't something you either know or don't know; rather, it is a continuous process. You will never be “finished” learning, and you will never be a “perfect” developer. Realizing this is one of the key steps to dealing with imposter syndrome. Every failure along the way, every bug you spend hours fixing or “easy” features that end up taking weeks, is an opportunity to grow. 
 
 ### Understand the Iceberg Analogy
 
