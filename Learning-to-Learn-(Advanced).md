@@ -1,5 +1,4 @@
 # Part 1
-**PLEASE READ: If you have taken our Intro to Programming class already, please feel free to skip Part 1 and move on to Part 2 below.**
 
 Learning how to learn is the art of being able to quickly pick up new skills as they come along. This will be useful throughout your entire coding career, and it’s the absolute fastest way to increase your productivity.
 
@@ -144,5 +143,86 @@ Asking for help earlier on will help you unblock yourself. You will feel better 
 When you cannot make progress, approach a colleague with your idea for a solution and one to two things that you’ve tried already. For more information, read through the “Asking for Help” page in the General Information section.
 
 # Part 2
-If you have taken our Intro to Programming class already, please feel free to begin here at Part 2 and skip Part 1.
+## Software Basics
+# Software is Powerful
+Software is one of the most powerful forces in the world today. With software, we are able to instruct machines to carry out complex but mundane tasks, connect us socially across the globe, deliver rich media experiences, and discover solutions to the problems that plague our society.
+
+Software's power lies in its flexibility and relatively low cost of production. Our ability to modify and improve a work product in real time leads to rapid improvements and innovations.
+
+While software is powerful, the very characteristics that make it so helpful can make it enormously difficult to produce.
+There is significant work that goes on "behind the scenes" which is not readily apparent to the end user. It is hard to assess the quality of work along the way. It is difficult to communicate the design and customer intention throughout the organization. It can be hard to coordinate the efforts of a team to reach the same goal.
+
+The flexibility of software means your toolkit is always improving and changing. Old techniques and design patterns may fall out of favor, be replaced, or be upgraded. Software must continually be considered with an eye toward future compatibility.
+
+The software can be prone to failure and breakdown. It can become hard to change or update, and if plans and requirements change along the way (they always will!) it can be hard for existing software to adapt.
+
+As software has become an increasingly central component of our economy several processes and strategies have been developed and honed along the way to not only answer the question of "what should we build?" but also ensure the whole team is on the same page, and high-quality software is delivered that consistently meets a customer's needs.
+
+## What is Agile?
+Among these processes is what is commonly referred to as Agile Software Development which is to continually deliver working, valuable, software.
+
+Agile refers to a specific set of formalized concepts that came about as an answer for the need to adapt to changing requirements of building software. In essence, Agile is about an incremental approach to building, such that a team is in a position to change direction quickly.
+Agile development as we know it today was synthesized in 2001 with the publication of the "[Manifesto for Agile Software Development](https://agilemanifesto.org/)" as a collaborative effort between 17 influential software developers. This document continues to serve as the most succinct and authoritative source on what it means to practice agile software development.
+
+There are four core principles of Agile:
+1. Individuals and interactions over processes and tools
+2. Working software over comprehensive documentation
+3. Customer collaboration over contract negotiation
+4. Responding to change over following a plan
+
+As well as these four (4) core values of Agile, there are twelve (12) principles, which will be discussed throughout the program.
+With the Agile approach, a subset of functionality is delivered, to production, and in total, before moving on to the next feature. This is valuable because it shortens the time between idea and validation.
+
+An example of implementing an Agile approach for adding new features to an existing website:
+* Prioritize different features for a website based on business value.
+* An image gallery was determined most important.
+* Designers provide guidance to integrate only this feature into the existing website.
+* Development team build and test this particular set of functionality and work with testers to verify it.
+* Image gallery is released, and user behavior is measured.
+* Process is repeated for remaining features, incorporating feedback.
+
+With the Agile approach, a subset of functionality is delivered, to production, and in total, before moving on to the next feature. This is valuable because it shortens the time between idea and validation. What if users love the feature and swamp the website with image uploads? Well that is a good thing to learn before they might do a similar thing with even larger videos; the team would have a chance to upgrade their web servers.
+
+## 80/20 Principle
+The common fear is that doing things "one-at-a-time" will lead to disjointed, piecemeal development. Agile does not discourage thinking holistically about an application design in light of what might be developed, rather it advocates delivery in working increments so as to remain flexible to constant feedback.
+
+The Pareto Rule referred to as the 80/20 Principle refers to 80% of your results coming from 20% of your effort. No matter how hard you work, it’s not about the volume of hours, it is about the quality of the work you perform. The easy things we default towards when resisting the hard things are about falling into 80% of wasted time. So the 80/20 rule is a measurement of extraordinary results produced through 20% of your actions.
+
+The context of software development suggests that 80% of users will only use 20% of features, so why not develop that 20% of features first?
+Agile methodologies help reduce the risk of delivering an application bloated with features that hardly anybody uses.
+
+It is therefore essential, when striving for an agile process in software development, if you ever are mired in discussion and debate, ask the question, "How does this quickly get us to working software?" This can help steer the focus of a team back on course.
+
+## Pitfalls without Planning
+The flexibility of software may make it appear simple, however, once we get down into the weeds, things can quickly become complicated.
+That is why planning is so important.
+
+### Scope Creep
+In software, the “scope” of a feature is a term used to describe how “big” it is and/or how much impact it has on the rest of an application. Various factors can contribute to the scope expanding, or creeping, causing a once simple feature to become complex.
+
+Scope creep can be fueled by assumptions, a lack of clear requirements or deadlines, or stakeholders fighting for their own interests.
+It's important to be very clear about what, exactly, should be built, and in what time frame.
+
+In general, Agile methodologies are focused on injecting feedback loops into the building process. It does this by incorporating lessons learned into subsequent iterations of building a product, an idea, a piece of code, or a team.
+
+### Missed Requirements
+Missed requirements can point to a process breakdown in how they are conveyed to developers or how developers confirm they are done. However, a great way to avoid missed requirements is to successfully translate the requirements into executable tests that will fail if a requirement is missed. Then there can be a simple way to verify that what is asked for has been delivered.
+
+### Changing Requirements
+A problem seen frequently in software development is that the requirements will change. The way these changes are introduced to a developer or team, over time, will determine if the team becomes successful or is slowly eroded and destroyed. Business plans will change, competition will need to be thwarted, the market will react unpredictably, there are all sorts of reasons that what we built last week needs to be completely different this week.
+
+Without a framework for managing changing requirements, development can become a free-for-all. Eager developers will switch quickly, writing slapdash code to please their superiors. Other developers will retreat to solid ground, preferring to work on established parts of the system they know won't change so as not to have weeks of earnest effort thrown away. Resentment will grow. Management won't be trusted. Features will be avoided in the hopes they will soon change anyway.
+
+### Doesn’t Work
+The worst pitfall of software development is delivering software that doesn't work as intended, or has bugs, or is difficult to maintain. Not only is it embarrassing for the company, but it should be embarrassing for the development team and ultimately the individual developer who lacked the personal responsibility and care to make it right.
+
+We all make mistakes, and bugs will always happen. However as software continues to grow more and more complicated, it is essential to build it in such a way that it can be quickly verified to perform the correct functionality.
+
+## Learn in Public
+Learning in public pretty much means what it sounds like. As you learn something, you share it with the public. If you're struggling with something you're learning, you share it. And then once you learn something you can write about it so others can learn from you.
+
+By building a public record of your interests and progress you can attract a community of mentors, peers, and supporters. They will help you learn faster than you ever could on your own. Your network could be vast, consisting of experts in every field, unconstrained by your org chart.
+
+When job hunting, prospective employers may have followed your work, or they can pull it up on demand. Or — more likely — they may seek you out themselves, for one of the 70% of jobs that are never published.
+It is simply the fastest way to learn, establish your network, and build your career. This means it is also sustainable because you are primarily doing it for your own good. It just so happens that, as a result, the community benefits too. Win-win.
 
