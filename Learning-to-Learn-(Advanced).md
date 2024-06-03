@@ -143,8 +143,8 @@ Asking for help earlier on will help you unblock yourself. You will feel better 
 When you cannot make progress, approach a colleague with your idea for a solution and one to two things that you’ve tried already. For more information, read through the “Asking for Help” page in the General Information section.
 
 # Part 2
-## Software Basics
-# Software is Powerful
+
+## Software is Powerful
 Software is one of the most powerful forces in the world today. With software, we are able to instruct machines to carry out complex but mundane tasks, connect us socially across the globe, deliver rich media experiences, and discover solutions to the problems that plague our society.
 
 Software's power lies in its flexibility and relatively low cost of production. Our ability to modify and improve a work product in real time leads to rapid improvements and innovations.
