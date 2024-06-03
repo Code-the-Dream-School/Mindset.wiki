@@ -1,3 +1,6 @@
+# Part 1
+If you have taken our Intro to Programming class already, please feel free to skip Part 1 and move on to Part 2 below.
+
 Learning how to learn is the art of being able to quickly pick up new skills as they come along. This will be useful throughout your entire coding career, and it’s the absolute fastest way to increase your productivity.
 
 We will be going through the following sections:
@@ -139,3 +142,7 @@ Voicing your fears to fellow students or mentors is a way to share that you need
 Asking for help earlier on will help you unblock yourself. You will feel better about your work and how much you can get done on a given day. That’s not to say you should always ask for help. When tackling a challenging problem, you need to first try to solve it yourself. Setting a timer for yourself so as to not sink too much time into one problem is a good practice.
 
 When you cannot make progress, approach a colleague with your idea for a solution and one to two things that you’ve tried already. For more information, read through the “Asking for Help” page in the General Information section.
+
+# Part 2
+If you have taken our Intro to Programming class already, please feel free to begin here at Part 2 and skip Part 1.
+
