@@ -1,5 +1,5 @@
 # Part 1
-`**PLEASE READ:** If you have taken our Intro to Programming class already, please feel free to skip Part 1 and move on to Part 2 below.`
+**PLEASE READ: If you have taken our Intro to Programming class already, please feel free to skip Part 1 and move on to Part 2 below.**
 
 Learning how to learn is the art of being able to quickly pick up new skills as they come along. This will be useful throughout your entire coding career, and it’s the absolute fastest way to increase your productivity.
 
