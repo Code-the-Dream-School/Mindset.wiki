@@ -64,7 +64,7 @@ Better organization can help you prioritize tasks, maintain concentration, and o
 At Code the Dream, you're part of a community! Make the most of your mentors, staff, fellow students, and other resources by following these tips:
 * **Find a Study Partner**: You are starting this class with dozens of other students, so take advantage of that by finding a study partner! Having a study partner can make studying more fun, keep you motivated and hold you accountable to your study plan, and help you understand difficult concepts by explaining them to each other.
 * **Ask for Help**: Most importantly, reach out to your cohort leader or a mentor when you're stuck or confused about something you're studying! Remember that asking for help is a good thing—it shows that you're willing to learn and improve. 
-* **Use External Resources**: Use other online resources to help provide additional explanations, examples, or practice exercises to reinforce what you’re learning. Past students have loved using YouTube, W3Schools, JavaScript.info, and MDM Web Docs.
+* **Use External Resources**: Use other online resources to help provide additional explanations, examples, or practice exercises to reinforce what you’re learning. Past students have loved using YouTube, W3Schools, JavaScript.info, and MDN Web Docs.
 
 As you decide which of these you want to start using, make sure you take note of how each strategy is working over the next few weeks, so you can adapt your strategies as you go. Change what isn’t working for you and experiment with new ideas.
 
