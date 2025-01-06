@@ -12,9 +12,9 @@ This student handbook is designed to be a resource for you. Think of it as your 
 **[Review the Student Handbook here.](https://docs.google.com/document/d/1LH3BlM7vdVSb9m0eNJElx3xbhmtwLXhCHD5tkq-acVU/edit?usp=sharing )**
 
 You may review all of it if you wish, or only refer to it when necessary, but we highly recommend you read through the following sections to learn what is expected of you: 
-* [Program Path](https://docs.google.com/document/d/1LH3BlM7vdVSb9m0eNJElx3xbhmtwLXhCHD5tkq-acVU/edit#heading=h.ybgdd0y7ijw), 
-* [Code of Conduct](https://docs.google.com/document/d/1LH3BlM7vdVSb9m0eNJElx3xbhmtwLXhCHD5tkq-acVU/edit#heading=h.kb24co563e4y), and most importantly, 
-* all of the [Academic Policies](https://docs.google.com/document/d/1LH3BlM7vdVSb9m0eNJElx3xbhmtwLXhCHD5tkq-acVU/edit#heading=h.qnfhbiiq74wb).
+* [Program Path](https://docs.google.com/document/d/1LH3BlM7vdVSb9m0eNJElx3xbhmtwLXhCHD5tkq-acVU/edit?tab=t.0#bookmark=id.wgu2x82r9yrl), 
+* [Code of Conduct](https://docs.google.com/document/d/1LH3BlM7vdVSb9m0eNJElx3xbhmtwLXhCHD5tkq-acVU/edit?tab=t.0#bookmark=id.apm3kma4nc7y), and most importantly, 
+* all of the [Academic Policies](https://docs.google.com/document/d/1LH3BlM7vdVSb9m0eNJElx3xbhmtwLXhCHD5tkq-acVU/edit?tab=t.0#bookmark=id.q6gxtsa2ti7m).
 
 After you finish reviewing, please take our 2-min student handbook quiz.
 
