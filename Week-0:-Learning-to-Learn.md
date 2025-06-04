@@ -3,26 +3,17 @@ Learning how to learn is the art of being able to quickly pick up new skills as 
 We will be going through the following sections:
 1. **Student Handbook**
 2. **Recommended Learning Strategies**
-3. **Make Your Study Plan!**
-4. **Improving Your Mindset**
+3. **Improving Your Mindset**
 
 ## Student Handbook
 This student handbook is designed to be a resource for you. Think of it as your map in a new land. Understanding its contents will help guide you through your CTD experience and set you up for success!
 
-**[Review the Student Handbook here.](https://docs.google.com/document/d/1LH3BlM7vdVSb9m0eNJElx3xbhmtwLXhCHD5tkq-acVU/edit?usp=sharing )**
+**[Review the Student Handbook here.](https://docs.google.com/document/d/1LH3BlM7vdVSb9m0eNJElx3xbhmtwLXhCHD5tkq-acVU/edit?usp=sharing)**
 
 You may review all of it if you wish, or only refer to it when necessary, but we highly recommend you read through the following sections to learn what is expected of you: 
-* [Program Path](https://docs.google.com/document/d/1LH3BlM7vdVSb9m0eNJElx3xbhmtwLXhCHD5tkq-acVU/edit?tab=t.0#bookmark=id.wgu2x82r9yrl), 
-* [Code of Conduct](https://docs.google.com/document/d/1LH3BlM7vdVSb9m0eNJElx3xbhmtwLXhCHD5tkq-acVU/edit?tab=t.0#bookmark=id.apm3kma4nc7y), and most importantly, 
+* [Our AI Policy](https://docs.google.com/document/d/1uXzzj01g4GAPkvdbjJ3eOKBELDNerglYVCdLBKJhYB0/edit?usp=sharing), 
+* [Program Path](https://docs.google.com/document/d/1LH3BlM7vdVSb9m0eNJElx3xbhmtwLXhCHD5tkq-acVU/edit?tab=t.0#bookmark=id.wgu2x82r9yrl), and most importantly, 
 * all of the [Academic Policies](https://docs.google.com/document/d/1LH3BlM7vdVSb9m0eNJElx3xbhmtwLXhCHD5tkq-acVU/edit?tab=t.0#bookmark=id.q6gxtsa2ti7m).
-
-After you finish reviewing, please take our 2-min student handbook quiz.
-
-**[Take the Student Handbook Quiz here.](https://forms.gle/DxsJMWmhYeRfEUzC9)** 
-
-This quiz is **self-grading**, meaning you'll receive instant feedback on your answers. After clicking the "Submit" button on the quiz, make sure you click "**View Score**" afterwards and review the correct answers carefully to any questions you may have missed.
-
-While the grade itself is not recorded and will not impact your participation at Code the Dream, **at least one attempted completion of this quiz is mandatory.** 
 
 ## Recommended Learning Strategies
 For many of you, this might be your first time learning to code, and you might need to utilize a completely different set of learning strategies than what you have used in the past to learn other skills. Coding requires intense focus and it's important to practice every single day. You will probably also have to get used to failing more often than you are comfortable with, but that's normal and it's all part of the journey. Therefore, figuring out which learning strategies work best for you early on is important. Below, we outline some strategies to consider:
