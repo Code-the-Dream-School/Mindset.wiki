@@ -1,4 +1,6 @@
-**IMPORTANT NOTE:** If you’ve taken our Intro to Programming class before, most of Part 1 will look familiar — but there are a few new sections worth checking out, mainly our **Student Handbook** and **AI Policy.** You’re welcome to skim Part 1 before moving on to Part 2 and focusing on the new material, which is specific to our Advanced classes.
+# **IMPORTANT NOTE** 
+
+If you’ve taken our Intro to Programming class before, most of Part 1 will look familiar — but there are a few new sections worth checking out, mainly our **Student Handbook** and **AI Policy.** You’re welcome to skim Part 1 before moving on to Part 2 and focusing on the new material, which is specific to our Advanced classes.
 
 # Part 1
 
