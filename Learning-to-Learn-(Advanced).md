@@ -5,26 +5,18 @@ Learning how to learn is the art of being able to quickly pick up new skills as 
 We will be going through the following sections:
 1. **Student Handbook**
 2. **Recommended Learning Strategies**
-3. **Make Your Study Plan!**
+3. **Revisit Your Study Plan**
 4. **Improving Your Mindset**
 
 ## Student Handbook
 This student handbook is designed to be a resource for you. Think of it as your map in a new land. Understanding its contents will help guide you through your CTD experience and set you up for success!
 
-**[Review the Student Handbook here.](https://docs.google.com/document/d/1LH3BlM7vdVSb9m0eNJElx3xbhmtwLXhCHD5tkq-acVU/edit?usp=sharing )**
+**[Review the Student Handbook here.](https://docs.google.com/document/d/1LH3BlM7vdVSb9m0eNJElx3xbhmtwLXhCHD5tkq-acVU/edit?usp=sharing)**
 
 You may review all of it if you wish, or only refer to it when necessary, but we highly recommend you read through the following sections to learn what is expected of you: 
-* [Program Path](https://docs.google.com/document/d/1LH3BlM7vdVSb9m0eNJElx3xbhmtwLXhCHD5tkq-acVU/edit#heading=h.ybgdd0y7ijw), 
-* [Code of Conduct](https://docs.google.com/document/d/1LH3BlM7vdVSb9m0eNJElx3xbhmtwLXhCHD5tkq-acVU/edit#heading=h.kb24co563e4y), and most importantly, 
-* all of the [Academic Policies](https://docs.google.com/document/d/1LH3BlM7vdVSb9m0eNJElx3xbhmtwLXhCHD5tkq-acVU/edit#heading=h.qnfhbiiq74wb).
-
-After you finish reviewing, please take our 2-min student handbook quiz.
-
-**[Take the Student Handbook Quiz here.](https://forms.gle/DxsJMWmhYeRfEUzC9)** 
-
-This quiz is **self-grading**, meaning you'll receive instant feedback on your answers. After clicking the "Submit" button on the quiz, make sure you click "**View Score**" afterwards and review the correct answers carefully to any questions you may have missed.
-
-While the grade itself is not recorded and will not impact your participation at Code the Dream, **at least one attempted completion of this quiz is mandatory.** 
+* [Our AI Policy](https://docs.google.com/document/d/1uXzzj01g4GAPkvdbjJ3eOKBELDNerglYVCdLBKJhYB0/edit?usp=sharing), 
+* [Program Path](https://docs.google.com/document/d/1LH3BlM7vdVSb9m0eNJElx3xbhmtwLXhCHD5tkq-acVU/edit?tab=t.0#bookmark=id.wgu2x82r9yrl), and most importantly, 
+* all of the [Academic Policies](https://docs.google.com/document/d/1LH3BlM7vdVSb9m0eNJElx3xbhmtwLXhCHD5tkq-acVU/edit?tab=t.0#bookmark=id.q6gxtsa2ti7m).
 
 ## Recommended Learning Strategies
 For many of you, this might be your first time learning to code, and you might need to utilize a completely different set of learning strategies than what you have used in the past to learn other skills. Coding requires intense focus and it's important to practice every single day. You will probably also have to get used to failing more often than you are comfortable with, but that's normal and it's all part of the journey. Therefore, figuring out which learning strategies work best for you early on is important. Below, we outline some strategies to consider:
@@ -37,7 +29,7 @@ Firstly, you need to figure out how you learn best. Here are some options below:
 * **Learn by Doing**: Others learn best by just jumping into the code, learning form their mistakes, and improving along the way.
 * **Learn by Teaching**: The term "[rubber ducking](https://medium.com/@katiebrouwers/why-rubber-ducking-is-one-of-your-greatest-resources-as-a-developer-99ac0ee5b70a)" refers to when a programmer explains or teaches their code problem to a rubber duck or another person. It sounds silly, but it helps because explaining the problem out loud forces you to think it through step by step, often revealing the solution. It's like teaching the other person (or the duck), but really you're teaching yourself!
 
-There is no right or wrong way. It’s all individual. What matters is that you find the style that works for you. Most often, it is a combination of multiple options, and sometimes even all of the above. Code the Dream provides materials in a variety of formats to help you absorb the information no matter which style you prefer.
+There is no right or wrong way. What matters is that you find the style that works for **you**! Most often, it is a combination of multiple options, and sometimes even all of the above. Code the Dream provides materials in a variety of formats to help you absorb the information no matter which style you prefer.
 
 Other than recognizing how you learn best, there are multiple other strategies, habits, and behaviors you can implement to improve your focus and make your learning as efficient as possible. Here are some strategies below to help you get started on brainstorming what works best for you.
 
@@ -68,17 +60,27 @@ At Code the Dream, you're part of a community! Make the most of your mentors, st
 
 As you decide which of these you want to start using, make sure you take note of how each strategy is working over the next few weeks, so you can adapt your strategies as you go. Change what isn’t working for you and experiment with new ideas.
 
-## Make Your Study Plan!
-Research has shown that writing down your goals is **70% more likely** to generate success. By prioritizing tasks in a written format, your attention is directed to where it’s needed most. Putting your goals on paper clarifies your intentions, monitors your progress, and boosts memory retention. It's the ultimate key to transforming aspirations into achievements!
+## Review and Revise Your Study Plan!
+Research has shown that writing down your goals is **70% more likely** to generate success. By prioritizing tasks in a written format, your attention is directed to where it’s needed most! 
 
-Now it's your turn to create your own study plan:
-1. Click on the Study Plan link provided below and answer the questions on the form. 
-2. Follow the instructions on the page, and you'll eventually be guided to make a Google spreadsheet that outlines your study plan. 
-3. Once you've filled out the spreadsheet, save it as a PDF, upload it to the form, make sure you've answered all the other questions on the form, and click submit. 
+First, let's revisit the CTD Study Plan you created when you submitted your Registration Form. Please pull up this document now.
 
-**[Access the Study Plan Submission Form here](https://airtable.com/appoSRJMlXH9KvE6w/shrlKFdru9yriJj0f ).**
+(If you can't find your old Study Plan or would like to create a new one, follow these steps:
+1. Open this link [here](https://docs.google.com/spreadsheets/d/1WuVZLh82AciF8FMioWMcBjF5ZmvQYcQg8XX8KyIXIL0/copy) and click "Make a Copy" when prompted.
+2. Follow the instructions on the spreadsheet to create your study plan. 
+3. Once you've filled out the spreadsheet, save it as a PDF, upload it to the form, make sure you've answered all the other questions on the form, and click submit.) 
 
-This activity is **mandatory**, and CTD staff will review your study plan to make sure it's practical and achievable. This is your chance to take charge of your learning and set yourself up for success!
+Second, watch this 11-minute video below to learn how to deal with feeling like you never have enough time in the day!
+https://www.youtube.com/watch?v=n3kNlFMXslo 
+
+Third, answer the following questions and make improvements to your Study Plan. Putting your goals on paper clarifies your intentions, monitors your progress, and boosts memory retention!
+* Is Code the Dream a priority for you? Explain why or why not.
+* Think about a time when you were most productive. What specific strategies, habits, or behaviors did you use during that period? 
+* How can you adapt or incorporate those strategies at Code the Dream?
+* In addition to the ideas you just came up with, review the Recommended Learning Strategies in the above lesson material  – which ones do you want to try out?
+* Take a final look at your study plan. What challenges are you going to run into when you try to study during this time and how will you handle those challenges?
+
+This activity is **mandatory**, and CTD staff will review your study plan to make sure it's practical and achievable. This is your chance to take charge of your learning and set yourself up for success! 
 
 ## Improving Your Mindset
 ### Growth Mindset
