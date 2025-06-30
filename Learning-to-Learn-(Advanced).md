@@ -1,3 +1,5 @@
+**If you’ve taken our Intro to Programming class before, most of Part 1 will look familiar — but there are a few new sections worth checking out, mainly our Student Handbook and AI Policy. You’re welcome to skim Part 1 before moving on to Part 2 and focusing on the new material, which is specific to our Advanced classes.**
+
 # Part 1
 
 Learning how to learn is the art of being able to quickly pick up new skills as they come along. This will be useful throughout your entire coding career, and it’s the absolute fastest way to increase your productivity.
@@ -63,7 +65,7 @@ As you decide which of these you want to start using, make sure you take note of
 ## Review and Revise Your Study Plan!
 Research has shown that writing down your goals is **70% more likely** to generate success. By prioritizing tasks in a written format, your attention is directed to where it’s needed most! 
 
-First, let's revisit the CTD Study Plan you created when you submitted your Registration Form. Please pull up this document now.
+First, let's revisit the CTD Study Plan you created before. Please pull up this document now.
 
 (If you can't find your old Study Plan or would like to create a new one, follow these steps:
 1. Open this link [here](https://docs.google.com/spreadsheets/d/1WuVZLh82AciF8FMioWMcBjF5ZmvQYcQg8XX8KyIXIL0/copy) and click "Make a Copy" when prompted.
