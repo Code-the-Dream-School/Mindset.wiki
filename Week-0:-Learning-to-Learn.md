@@ -24,7 +24,7 @@ Firstly, you need to figure out how you learn best. Here are some options below:
 * **Learn by Books**: Some people learn best from reading books, which tend to be very in-depth but can also become outdated quickly. 
 * **Learn by Video**: Others learn best from video, appreciating the visual elements and being able to follow along. 
 * **Learn by Examples**: Some learn by reading documentation and source code. 
-* **Learn by Doing**: Others learn best by just jumping into the code, learning form their mistakes, and improving along the way.
+* **Learn by Doing**: Others learn best by just jumping into the code, learning from their mistakes, and improving along the way.
 * **Learn by Teaching**: The term "[rubber ducking](https://medium.com/@katiebrouwers/why-rubber-ducking-is-one-of-your-greatest-resources-as-a-developer-99ac0ee5b70a)" refers to when a programmer explains or teaches their code problem to a rubber duck or another person. It sounds silly, but it helps because explaining the problem out loud forces you to think it through step by step, often revealing the solution. It's like teaching the other person (or the duck), but really you're teaching yourself!
 
 There is no right or wrong way. What matters is that you find the style that works for **you**! Most often, it is a combination of multiple options, and sometimes even all of the above. Code the Dream provides materials in a variety of formats to help you absorb the information no matter which style you prefer.
@@ -66,7 +66,7 @@ First, let's revisit the CTD Study Plan you created when you submitted your Regi
 (If you can't find your old Study Plan or would like to create a new one, follow these steps:
 1. Open this link [here](https://docs.google.com/spreadsheets/d/1WuVZLh82AciF8FMioWMcBjF5ZmvQYcQg8XX8KyIXIL0/copy) and click "Make a Copy" when prompted.
 2. Follow the instructions on the spreadsheet to create your study plan. 
-3. Once you've filled out the spreadsheet, save it as a PDF, upload it to the form, make sure you've answered all the other questions on the form, and click submit.) 
+3. If you've updated your Study Plan since you registered, you can message it to your Cohort Leader so they can update the Study Plan we have on file for you.  This is not required, you can just keep your revised Study Plan yourself to refer to if you would prefer.  
 
 Second, watch this 11-minute video below to learn how to deal with feeling like you never have enough time in the day!
 https://www.youtube.com/watch?v=n3kNlFMXslo 
@@ -126,7 +126,7 @@ It can be tough to measure your own progress, but it’s important to create con
 
 When you're feeling inadequate and like you're not progressing, look back at your older projects and compare them to your newest ones. You'll instantly see how much you've learned, both in terms of the end product and the code quality.
 
-You can also take notes whenever you feel like you accomplished something. It can be something short like “learned how for loops work in JavaScript” or large like “finished my first project”. It’s very easy to forget how much you’ve learned along the way, and looking back at these notes will help you realize it. As a bonus, it also helps to cope with imposter syndrome by literally showing you all the things you’ve accomplished.d
+You can also take notes whenever you feel like you accomplished something. It can be something short like “learned how for loops work in JavaScript” or large like “finished my first project”. It’s very easy to forget how much you’ve learned along the way, and looking back at these notes will help you realize it. As a bonus, it also helps to cope with imposter syndrome by literally showing you all the things you’ve accomplished.
 
 Coding is a marathon, not a sprint. You don’t need to become a rockstar coder and land your dream job in 2 weeks. Take it slow, improve a bit day by day, and measure your progress. Don’t compare it to anyone else’s.
 
